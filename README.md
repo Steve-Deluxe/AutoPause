@@ -25,7 +25,7 @@ A lightweight, client-side Fabric mod that automatically opens the pause menu af
 ## 🔗 Links
 
 - **Modrinth:** [Download AutoPause](https://modrinth.com/mod/autopause-steve_deluxe)
-- **CurseForge:** [Download AutoPause](YOUR_CURSEFORGE_PROJECT_URL)
+- **CurseForge:** [Download AutoPause](https://www.curseforge.com/minecraft/mc-mods/autopause/preview)
 
 ## 📥 Installation
 
